@@ -19,6 +19,13 @@ Aktuálne značkujeme len podstatné meno (Petr, prezident, hostinský) v zákla
   * povolania: profesor, zámečník
   * skupiny ľudí za ktorých niekto môže vystupovať: kapela, tým, oddělení, škola, kancelář
   * zvieratá, duchovia, ... 
+* **podtrieda: _person/individual**
+  * v jednotnom čísle token reprezentuje práve jedna osoba
+* **podtrieda: _person/profession**
+  * jednotlivec, ktorý aktívne a sústavne vykonáva fyzickú/duševnú prácu
+  * vrátane archaických: napr. markytánka, vozataj
+* **podtrieda: _person/nationality**
+  * osoba pomenovaná na základe národnosti, alebo geografického pôvodu (napr. Brňák)
 
 **vlastnosť: _substance**
   * jedná sa o slová, ktoré reprezentujú hmotu (niečo, čo zaberá priestor a je hmotné).
